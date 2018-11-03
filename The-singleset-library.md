@@ -11,11 +11,11 @@ Elements of a set are structures of any kind whit a common property: all of them
 
 which is also a `struct` itself with two field pointing the same field of the structure of previous and the next element of the set. What the library does is to handle this two pointers: set them when adding/removing elements, and iterate trough them when looking for an element.
 
-`typedef struct singleset_header
-{
-    struct singleset_header *previous;
-    struct singleset_header *next;
-} singleset_header;`
+`typedef struct singleset_header`  
+`{`  
+`    struct singleset_header *previous;`  
+`    struct singleset_header *next;`  
+`} singleset_header;`  
 
 ### Create a set
 
